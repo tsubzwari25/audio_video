@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "367476491894",
+    "project_id": "audiovideo-11359",
+    "storage_bucket": "audiovideo-11359.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367476491894:android:d8274b7579ea049b43c157",
+        "android_client_info": {
+          "package_name": "com.example.audio_video"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "367476491894-0uhuog9djbsocmug7jbl947geqbea2j4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC54i2yNNVgheZxPDR76Imi5iNaAMk68ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "367476491894-0uhuog9djbsocmug7jbl947geqbea2j4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

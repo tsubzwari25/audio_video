@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>367476491894-lh5arkd7868l983j3h957q4537qgeeh0.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.367476491894-lh5arkd7868l983j3h957q4537qgeeh0</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDcjCPMoyq0-1P96kis7-G0EyBZR3VTA4Y</string>
+	<key>GCM_SENDER_ID</key>
+	<string>367476491894</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.audioVideo</string>
+	<key>PROJECT_ID</key>
+	<string>audiovideo-11359</string>
+	<key>STORAGE_BUCKET</key>
+	<string>audiovideo-11359.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:367476491894:ios:f99b6a9bcf8ddfe543c157</string>
+</dict>
+</plist>
